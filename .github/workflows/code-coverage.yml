@@ -2,9 +2,9 @@ name: Code-coverage
 
 on:
   push:
-    branches: [ dev-div,main, rc/*, feat/* ]
+    branches: [ main, rc/*, feat/* ]
   pull_request:
-    branches: [ dev-div,main, rc/*, feat/* ]
+    branches: [ main, rc/*, feat/* ]
   workflow_dispatch:
 
 jobs:

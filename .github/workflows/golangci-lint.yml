@@ -3,9 +3,9 @@ name: golangci-lint
 on:
   push:
     branches:
-      - dev-div
+      - main
   pull_request:
-    branches: [ dev-div,main, rc/*, feat/* ]
+    branches: [ main, rc/*, feat/* ]
 
 permissions:
   contents: read

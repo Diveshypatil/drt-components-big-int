@@ -2,7 +2,7 @@ name: Tests
 
 on:
   pull_request:
-    branches: [ dev-div,main, rc/*, feat/* ]
+    branches: [ main, rc/*, feat/* ]
     types: [ opened, ready_for_review ]
   push:
   workflow_dispatch:
