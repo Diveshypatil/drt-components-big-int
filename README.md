@@ -1,2 +1,21 @@
 # drt-components-big-int
-A library for allocating and operating with Go big ints in a more controlled way
+
+Small Go building blocks for working with `math/big` integers.
+
+| Package | What it is for |
+|---|---|
+| [`twos-complement`](twos-complement/) | Convert `*big.Int` to and from big-endian two's complement bytes, and compute their length without building them. |
+| [`managed-big-int`](managed-big-int/) | An arena that stores many big integers in one flat slice and refers to them with small pointer-free handles. |
+
+The two packages are independent of each other.
+
+- `twos-complement` is used in production by the DharitrI Go VM, [drt-go-chain-vm](https://github.com/DharitriCore/drt-go-chain-vm).
+- `managed-big-int` is **experimental: it is not used anywhere and has never been tested in production.**
+
+## Development
+
+```
+make test   # unit tests with race detector and atomic coverage profile (coverage.txt)
+```
+
+CI (`.github/workflows`) runs the tests, a coverage report with a minimum threshold, and `golangci-lint`.
